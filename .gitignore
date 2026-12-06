@@ -1,0 +1,24 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_*
+*_ed25519
+
+# Backups never go in Git
+backups/
+*.dump
+*.tar.zst
+
+# Terraform (from B6)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# macOS
+.DS_Store
